@@ -1,0 +1,9 @@
+node_modules
+.parcel-cache
+dist
+.git
+.gitignore
+.env
+uploads
+server/data
+*.log
